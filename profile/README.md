@@ -26,8 +26,8 @@
 
 | Project | What it is | |
 |---------|------------|---|
-| [**Idea to Loan**](https://ideatoloan.com) | Describe a business idea and get a free, straight verdict. If it holds up, $5 buys a researched draft loan proposal with numbered sources, as PDF or Word. | **$5** per proposal, check is free |
 | [**WARN Index**](https://warnindex.com) | US layoff notices from 47 states and DC in one searchable place. Scraped daily, enriched by an LLM, mapped and charted. | **48** jurisdictions, daily |
+| [**Idea to Loan**](https://ideatoloan.com) | Describe a business idea and get a free, straight verdict. If it holds up, $5 buys a researched draft loan proposal with numbered sources, as PDF or Word. | **$5** per proposal, check is free |
 | [**r12d**](https://r12d.ch) | Privacy-first QR stickers, short links, a photo inventory and lost-and-found for households and small businesses. | **0** visitor trackers |
 | [**Flock camera map**](https://fluck.r12d.ch) | A map of 336,000 Flock Safety surveillance devices that doesn't track the people looking at it. | **0** third-party requests |
 | [**Restroom QR ad network**](https://pisspooridea.lol) | Venues put QR stickers in their restrooms; ad revenue is split across venues by traffic. | **0** raw IPs stored |
