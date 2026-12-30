@@ -27,7 +27,7 @@
 | Project | What it is | |
 |---------|------------|---|
 | [**WARN Index**](https://warnindex.com) | US layoff notices from 47 states and DC in one searchable place. Scraped daily, enriched by an LLM, mapped and charted. | **48** jurisdictions, daily |
-| [**Idea to Loan**](https://ideatoloan.com) | Describe a business idea and get a free, straight verdict. If it holds up, $5 buys a researched draft loan proposal with numbered sources, as PDF or Word. | **$5** per proposal, check is free |
+| [**Idea to Loan**](https://ideatoloan.com) | Describe a business idea and get a free, straight verdict. If it holds up, $5 buys a researched draft business proposal with numbered sources, as PDF or Word. | **$5** per proposal, check is free |
 | [**r12d**](https://r12d.ch) | Privacy-first QR stickers, short links, a photo inventory and lost-and-found for households and small businesses. | **0** visitor trackers |
 | [**Restroom QR ad network**](https://pisspooridea.lol) | Venues put QR stickers in their restrooms; ad revenue is split across venues by traffic. | **0** raw IPs stored |
 | [**K3s homelab platform**](https://raphaelwieland.com/homelab/) | A small production platform in a closet: Flux GitOps, a review app per pull request, managed Postgres, full observability. | **100+** review-app deploys |
